@@ -1,5 +1,7 @@
 # Quote Generator
 
+**▶ Live preview:** not published yet — run locally (see below).
+
 A Python quote generator that serves random quotes from a local quotes file.
 
 ## Files
